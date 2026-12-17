@@ -1,0 +1,2 @@
+/* The AiChat logo already contains the wordmark; hide the duplicate site name. */
+.velu-header__wordmark { display: none; }

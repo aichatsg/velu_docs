@@ -1,40 +1,37 @@
-# Your documentation, powered by Velu
+# Mintlify Starter Kit
 
-This repository is your documentation site, built with [Velu](https://getvelu.com).
-Edit the Markdown, push to GitHub, and Velu builds and deploys your site
-automatically — there's no build step to run yourself.
+Click on `Use this template` to copy the Mintlify starter kit. The starter kit contains examples including
 
-## Preview locally
+* Guide pages
 
-```bash
-npm install -g @veluai/velu   # one-time
-velu dev                      # start the live preview
+* Navigation
+
+* Customizations
+
+* API Reference pages
+
+* Use of popular components
+
+### Development
+
+Install the [Mintlify CLI](https://www.npmjs.com/package/mintlify) to preview the documentation changes locally. To install, use the following command
+
+```
+npm i -g mintlify
 ```
 
-Open the URL it prints. The preview live-reloads as you edit content or
-`velu.json`.
+Run the following command at the root of your documentation (where docs.json is)
 
-## What's in here
+```
+mintlify dev
+```
 
-| Path | What it is |
-|---|---|
-| `velu.json` | Site config — name, colors, logo, and the `navigation` tree |
-| `index.mdx`, `quickstart.mdx`, `development.mdx` | Top-level pages |
-| `essentials/`, `ai-tools/` | Grouped content pages |
-| `api-reference/openapi.json` | OpenAPI spec → an auto-generated API reference |
-| `favicon.svg` | Your site's favicon |
+### Publishing Changes
 
-## Editing
+Install our Github App to auto propagate changes from your repo to your deployment. Changes will be deployed to production automatically after pushing to the default branch. Find the link to install on your dashboard.
 
-- **Write content** in Markdown, plus Velu components (Callout, CodeGroup, Card,
-  and more) — see `essentials/markdown.mdx` for examples.
-- **Add a page**: create a new `.mdx` file, then reference its path under
-  `navigation` in `velu.json`. Paths are relative to the repo root with no
-  extension (e.g. `"essentials/markdown"` → `essentials/markdown.mdx`).
-- **Customize** colors, logo, fonts, tabs, and the footer in `velu.json`.
+#### Troubleshooting
 
-Run `velu validate` to check your config and content before you push.
+* Mintlify dev isn't running - Run `mintlify install` it'll re-install dependencies.
 
-## Deploy
-
-Push to this repo. Velu rebuilds and redeploys on every push — no extra steps.
+* Page loads as a 404 - Make sure you are running in a folder with `docs.json`

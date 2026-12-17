@@ -1,101 +1,155 @@
 {
   "$schema": "https://veludocs.com/velu.schema.json",
-  "name": "velu-starter",
-  "url": "https://veludocs.com",
+  "theme": "thulir",
+  "name": "AiChat",
   "colors": {
-    "primary": "#dc143c"
+    "primary": "#9741FE",
+    "light": "#0DEF93",
+    "dark": "#9741FE"
   },
-  "favicon": "/favicon.svg",
-  "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "mcp",
-      "cursor",
-      "vscode"
-    ]
-  },
+  "favicon": "/favicon.ico",
   "navigation": {
-    "anchors": [
-      {
-        "anchor": "Documentation",
-        "icon": "book-open",
-        "href": "https://veludocs.com"
-      },
-      {
-        "anchor": "Community",
-        "icon": "users",
-        "href": "https://veludocs.com/community"
-      }
-    ],
     "tabs": [
       {
-        "tab": "Guides",
-        "groups": [
+        "tab": "Essentials",
+        "pages": [
           {
-            "group": "Getting Started",
-            "icon": "rocket",
+            "group": "Get Started",
             "pages": [
-              "index",
-              "quickstart",
-              "development"
+              "introduction",
+              "video-walkthrough",
+              "SigningUpforanAiChatAccount",
+              "Onboarding"
             ]
           },
           {
-            "group": "Customization",
-            "icon": "sliders-horizontal",
+            "group": "Building Your Chatbot",
             "pages": [
-              "essentials/settings",
-              "essentials/navigation"
+              {
+                "group": "Components of Your Bot",
+                "pages": [
+                  "knowledgebase",
+                  "productcatalog",
+                  "Flows",
+                  "chatbotconfiguration"
+                ]
+              },
+              "customizingandinstallingwebwidget",
+              "testing-chatbot",
+              "content-redaction"
             ]
           },
           {
-            "group": "Writing Content",
-            "icon": "pen-line",
+            "group": "Engage & Customer Support",
             "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images"
+              "Conversation",
+              "activatinglivechat",
+              "customersurvey"
             ]
           },
           {
-            "group": "AI Tools",
-            "icon": "sparkles",
+            "group": "Social Messaging Channels",
             "pages": [
-              "ai-tools/claude-code",
-              "ai-tools/cursor"
+              {
+                "group": "Facebook",
+                "pages": [
+                  "messaging-channels/connecting-facebook",
+                  "messaging-channels/comment-automation"
+                ]
+              },
+              {
+                "group": "WhatsApp",
+                "pages": [
+                  "GuidetoIntegratingWhatsApp",
+                  "activatingwhatsappbroadcast",
+                  "messaging-channels/migrating-whatsapp-number",
+                  "whatsappFAQs"
+                ]
+              },
+              {
+                "group": "Instagram",
+                "pages": [
+                  "messaging-channels/connecting-instagram",
+                  "messaging-channels/instagram-comment-automation"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "3rd Party App Integrations",
+            "pages": [
+              "external-app-integrations/hubspot-integration"
+            ]
+          },
+          {
+            "group": "Analytics",
+            "pages": [
+              "dashboardoverview"
+            ]
+          },
+          {
+            "group": "Team Management",
+            "pages": [
+              "inviteteam",
+              "removeteam",
+              "rbac"
+            ]
+          },
+          {
+            "group": "Billing & Subscription",
+            "pages": [
+              "subscriptionplans",
+              "conversationcredits"
             ]
           }
         ]
       },
       {
-        "tab": "API Reference",
-        "icon": "terminal",
-        "openapi": "/openapi.json",
+        "tab": "Advanced Topics",
         "groups": [
           {
-            "group": "API Documentation",
+            "group": "Security & Access",
             "pages": [
-              "api-reference/introduction"
+              "single-sign-on"
+            ]
+          },
+          {
+            "group": "Ticketing",
+            "pages": [
+              "untitled-page-2"
             ]
           }
         ]
       }
     ]
   },
-  "api": {
-    "playground": {
-      "proxy": true
-    },
-    "examples": {
-      "languages": [
-        "curl",
-        "javascript",
-        "python",
-        "ruby"
-      ]
+  "logo": {
+    "light": "/logo/logo-light.svg",
+    "dark": "/logo/logo-dark.svg"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Support",
+        "href": "mailto:support@aichat.com"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Sign-up",
+      "href": "https://app.aichat.com/auth/register"
     }
+  },
+  "footer": {
+    "socials": {
+      "facebook": "https://facebook.com/aichat.co",
+      "linkedin": "https://sg.linkedin.com/company/aichat-pte-ltd"
+    }
+  },
+  "contextual": {
+    "options": []
+  },
+  "font": {
+    "family": "Geist"
   }
 }

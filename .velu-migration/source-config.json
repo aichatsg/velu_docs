@@ -1,0 +1,160 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "AiChat",
+  "colors": {
+    "primary": "#9741FE",
+    "light": "#0DEF93",
+    "dark": "#9741FE"
+  },
+  "appearance": {
+    "default": "light"
+  },
+  "favicon": "/favicon.ico",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Essentials",
+        "pages": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "video-walkthrough",
+              "SigningUpforanAiChatAccount",
+              "Onboarding"
+            ]
+          },
+          {
+            "group": "Building Your Chatbot",
+            "pages": [
+              {
+                "group": "Components of Your Bot",
+                "pages": [
+                  "knowledgebase",
+                  "productcatalog",
+                  "Flows",
+                  "chatbotconfiguration"
+                ]
+              },
+              "customizingandinstallingwebwidget",
+              "testing-chatbot",
+              "content-redaction"
+            ]
+          },
+          {
+            "group": "Engage & Customer Support",
+            "pages": [
+              "Conversation",
+              "activatinglivechat",
+              "customersurvey"
+            ]
+          },
+          {
+            "group": "Social Messaging Channels",
+            "pages": [
+              {
+                "group": "Facebook",
+                "pages": [
+                  "messaging-channels/connecting-facebook",
+                  "messaging-channels/comment-automation"
+                ]
+              },
+              {
+                "group": "WhatsApp",
+                "pages": [
+                  "GuidetoIntegratingWhatsApp",
+                  "activatingwhatsappbroadcast",
+                  "messaging-channels/migrating-whatsapp-number",
+                  "whatsappFAQs"
+                ]
+              },
+              {
+                "group": "Instagram",
+                "pages": [
+                  "messaging-channels/connecting-instagram",
+                  "messaging-channels/instagram-comment-automation"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "3rd Party App Integrations",
+            "pages": [
+              "external-app-integrations/hubspot-integration"
+            ]
+          },
+          {
+            "group": "Analytics",
+            "pages": [
+              "dashboardoverview"
+            ]
+          },
+          {
+            "group": "Team Management",
+            "pages": [
+              "inviteteam",
+              "removeteam",
+              "rbac"
+            ]
+          },
+          {
+            "group": "Billing & Subscription",
+            "pages": [
+              "subscriptionplans",
+              "conversationcredits"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Advanced Topics",
+        "groups": [
+          {
+            "group": "Security & Access",
+            "pages": [
+              "single-sign-on"
+            ]
+          },
+          {
+            "group": "Ticketing",
+            "pages": [
+              "untitled-page-2"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "logo": {
+    "light": "/logo/logo-light.svg",
+    "dark": "/logo/logo-dark.svg"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Support",
+        "href": "mailto:support@aichat.com"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Sign-up",
+      "href": "https://app.aichat.com/auth/register"
+    }
+  },
+  "footer": {
+    "socials": {
+      "facebook": "https://facebook.com/aichat.co",
+      "linkedin": "https://sg.linkedin.com/company/aichat-pte-ltd"
+    }
+  },
+  "integrations": {
+    "ga4": {
+      "measurementId": "G-KXBQDC077"
+    },
+    "gtm": {
+      "tagId": "GTM-KLRBFTTQ"
+    }
+  }
+}
