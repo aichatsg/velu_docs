@@ -236,9 +236,9 @@ To access an SSO-enabled organization:
     ### Step 1: **Start the connection in AiChat App**
 
     <img
-      src="/images/image-(15)-2.png"
-      alt="Image (15) 2"
-      title="Image (15) 2"
+      src="/images/single-sign-on/single-sign-on-aichat-entra-saml.png"
+      alt="AiChat SSO Microsoft Entra SAML selection option"
+      title="AiChat SSO Microsoft Entra SAML selection option"
       style={{ width:"52%" }}
     />
 
@@ -250,9 +250,9 @@ To access an SSO-enabled organization:
        3. Click **Create new connection**. On the next screen, you’ll be asked to enter more information obtained from Microsoft Entra ID.
 
     <img
-      src="/images/Aichat-SSO-Page.png"
-      alt="Aichat SSO Page"
-      title="Aichat SSO Page"
+      src="/images/single-sign-on/single-sign-on-aichat-sso-saml-created.png"
+      alt="SSO Entra SAML fields to complete"
+      title="SSO Entra SAML fields to complete"
       style={{ width:"50%" }}
     />
 
@@ -263,10 +263,10 @@ To access an SSO-enabled organization:
     ### Step 2: **Register AiChat in Microsoft Entra ID**
 
     <img
-      src="/images/image-(17).png"
-      alt="Image (17)"
-      title="Image (17)"
-      style={{ width:"68%" }}
+      src="/images/single-sign-on/single-sign-on-entra-create-enterprise-app.png"
+      alt="Create Entra Non-gallery Enterprise App"
+      title="Create Entra Non-gallery Enterprise App"
+      style={{ width:"100%" }}
     />
 
     1. Sign in to the **Microsoft Azure portal**, then open **Microsoft Entra ID**.
@@ -276,8 +276,6 @@ To access an SSO-enabled organization:
        - **Type** Select **Integrate any other applications you don't find in the gallery**
     4. After confirmation, you will be redirected to the application’s **Overview** page.
 
-    ![Image (18)](/images/image-\(18\).png "Image (18)")
-
     ### Step 3: **Copy AiChat data to Entra ID Enterprise App**
 
     1. Copy the following data from AiChat platform to the new Enterprise Application's Single Sign-on page
@@ -286,9 +284,9 @@ To access an SSO-enabled organization:
     4. Click save
 
     <img
-      src="/images/image-(21)-1.png"
-      alt="Image (21) 1"
-      title="Image (21) 1"
+      src="/images/single-sign-on/single-sign-on-aichat-copy-to-data.png"
+      alt="Copy ACS URL and Retry URL values from AiChat to Entra"
+      title="Copy data from AiChat to Entra"
       style={{ width:"84%" }}
     />
 
@@ -304,25 +302,23 @@ To access an SSO-enabled organization:
     5. Once added, SSO connection will automatically be tested and verified..
 
     <img
-      src="/images/image-(20)-1.png"
-      alt="Image (20) 1"
-      title="Image (20) 1"
-      style={{ width:"52%" }}
+      src="/images/single-sign-on/single-sign-on-entra-login-url.png"
+      alt="Copy Entra values to AiChat"
+      title="Copy Entra values to AiChat"
+      style={{ width:"100%" }}
     />
 
+    <img
+      src="/images/single-sign-on/single-sign-on-entra-metadata-url.png"
+      alt="Copy Metadata URL to AiChat"
+      title="Copy Metadata URL to AiChat"
+      style={{ width:"100%" }}
+    />
+    
     ### Step 5: **Add users and test SSO**
 
     1. Add or invite users to your organization in AiChat platform, then test the SSO connection.
-    2. Ensure each user’s email address in AiChat matches the **Email** property in Microsoft Entra ID to identify and match the user during SSO authentication.
-
-    Ensure each user’s email address in AiChat exactly matches their **primary email address** in Google Workspace. Enabling access to the Google SAML app does not automatically create an AiChat user account.
-
-    <img
-      src="/images/image-(25)-1.png"
-      alt="Image (25) 1"
-      title="Image (25) 1"
-      style={{ width:"93%" }}
-    />
+  
   </Tab>
   <Tab title="Google Workspace SAML">
     ### Connect using Google Workspace SAML
